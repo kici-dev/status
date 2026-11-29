@@ -40,19 +40,19 @@
     "url": "https://docs.kici.dev",
     "icon": "https://icons.duckduckgo.com/ip3/docs.kici.dev.ico",
     "slug": "docs",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 360,
-    "timeDay": 177,
-    "timeWeek": 229,
-    "timeMonth": 342,
-    "timeYear": 360,
+    "time": 358,
+    "timeDay": 133,
+    "timeWeek": 208,
+    "timeMonth": 333,
+    "timeYear": 358,
     "dailyMinutesDown": {
-      "2026-11-29": 0
+      "2026-11-29": 3
     }
   },
   {
