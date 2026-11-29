@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 571,
-    "timeDay": 609,
-    "timeWeek": 551,
-    "timeMonth": 582,
+    "timeDay": 577,
+    "timeWeek": 547,
+    "timeMonth": 586,
     "timeYear": 571,
     "dailyMinutesDown": {}
   },
@@ -29,8 +29,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 287,
-    "timeDay": 158,
-    "timeWeek": 228,
+    "timeDay": 175,
+    "timeWeek": 185,
     "timeMonth": 329,
     "timeYear": 287,
     "dailyMinutesDown": {}
@@ -42,18 +42,16 @@
     "slug": "docs",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 358,
-    "timeDay": 133,
-    "timeWeek": 208,
-    "timeMonth": 333,
-    "timeYear": 358,
-    "dailyMinutesDown": {
-      "2026-11-29": 3
-    }
+    "time": 357,
+    "timeDay": 102,
+    "timeWeek": 209,
+    "timeMonth": 339,
+    "timeYear": 357,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Auth",
@@ -67,9 +65,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 560,
-    "timeDay": 515,
-    "timeWeek": 547,
-    "timeMonth": 558,
+    "timeDay": 572,
+    "timeWeek": 543,
+    "timeMonth": 560,
     "timeYear": 560,
     "dailyMinutesDown": {}
   }
