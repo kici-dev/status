@@ -1,7 +1,7 @@
 url: https://auth.kici.dev/realms/kici-internal/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 722
-lastUpdated: 2026-12-02T18:02:23.594Z
+responseTime: 611
+lastUpdated: 2026-12-03T22:00:34.269Z
 startTime: 2026-06-06T02:17:01.770Z
 generator: Upptime <https://github.com/upptime/upptime>
